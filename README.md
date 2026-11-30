@@ -1,5 +1,7 @@
 # Telco Customer Churn Prediction
 
+**Live Demo:** [Test the App on Streamlit](https://telco-customer-churn-prediction-d9xeozqyqymdwpzcpjglrm.streamlit.app/)
+
 ## 📌 Project Overview
 
 Customer churn occurs when customers stop using a company's services. Predicting churn helps businesses identify customers who may leave and take proactive steps to improve customer retention.
